@@ -1,0 +1,1 @@
+# Jackknife-Noise-Characterization-of-CMB-data
