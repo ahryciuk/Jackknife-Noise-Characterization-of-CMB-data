@@ -1,1 +1,3 @@
-# Jackknife-Noise-Characterization-of-CMB-data
+# Calculating Amplitude Spectral Densities of CMB data
+
+## Problem Statement:
