@@ -1,6 +1,6 @@
 # Calculating Amplitude Spectral Densities of Scientific Image data
 
-I applied jackknife resampling techniques on high-dimensional image data to quantify noise and uncertainty characteristics.
+I applied jackknife resampling techniques on high-dimensional image data to quantify noise and uncertainty characteristics. Unfortunately I cannot share much data since it is proprietary, but I can go through the process.
 
 
 ## Problem Statement:
