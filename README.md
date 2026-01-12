@@ -1,4 +1,4 @@
-# Calculating Amplitude Spectral Densities of CMB data
+# Calculating Amplitude Spectral Densities of Scientific Image data
 
 I applied jackknife resampling techniques on high-dimensional image data to quantify noise and uncertainty characteristics.
 
